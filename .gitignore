@@ -1,0 +1,9 @@
+out/
+out-a/
+out-b/
+node_modules/
+.DS_Store
+Thumbs.db
+*.env
+.env*
+npm-debug.log*
